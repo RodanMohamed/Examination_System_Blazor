@@ -1,0 +1,22 @@
+# Build Folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Publish Output
+publish/
+
+# Secrets
+appsettings.json
+appsettings.Development.json
+
+
+node_modules/
